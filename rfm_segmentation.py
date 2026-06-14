@@ -2,8 +2,8 @@ import os
 import pandas as pd
 import numpy as np
 
-DATA_DIR = r"C:\Users\Lenovo\.gemini\antigravity\scratch\d2c_customer_churn\data"
-OUTPUT_DIR = r"C:\Users\Lenovo\.gemini\antigravity\scratch\d2c_customer_churn\part2"
+DATA_DIR = r"../data"
+OUTPUT_DIR = r"."
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 # Load raw datasets
